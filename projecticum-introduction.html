@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>8 Projecticum Introduction | Portfolio</title>
+  <meta name="description" content="8 Projecticum Introduction | Portfolio" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="8 Projecticum Introduction | Portfolio" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="8 Projecticum Introduction | Portfolio" />
+  
+  
+  
+
+<meta name="author" content="Lucas van der Heide" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="texbox-a-toolbox-for-text-utilities-in-r.html"/>
+
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+<style type="text/css">
+/* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}
+</style>
+
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li class="chapter" data-level="1" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i><b>1</b> Welcome</a></li>
+<li class="chapter" data-level="2" data-path="curriculum-vitae.html"><a href="curriculum-vitae.html"><i class="fa fa-check"></i><b>2</b> Curriculum Vitae</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="curriculum-vitae.html"><a href="curriculum-vitae.html#profile"><i class="fa fa-check"></i><b>2.1</b> Profile</a></li>
+<li class="chapter" data-level="2.2" data-path="curriculum-vitae.html"><a href="curriculum-vitae.html#education"><i class="fa fa-check"></i><b>2.2</b> Education</a></li>
+<li class="chapter" data-level="2.3" data-path="curriculum-vitae.html"><a href="curriculum-vitae.html#data-science-for-biology"><i class="fa fa-check"></i><b>2.3</b> Data Science for Biology</a></li>
+<li class="chapter" data-level="2.4" data-path="curriculum-vitae.html"><a href="curriculum-vitae.html#laboratory-skills"><i class="fa fa-check"></i><b>2.4</b> Laboratory Skills</a></li>
+<li class="chapter" data-level="2.5" data-path="curriculum-vitae.html"><a href="curriculum-vitae.html#projects"><i class="fa fa-check"></i><b>2.5</b> Projects</a></li>
+<li class="chapter" data-level="2.6" data-path="curriculum-vitae.html"><a href="curriculum-vitae.html#work-experience"><i class="fa fa-check"></i><b>2.6</b> Work Experience</a></li>
+<li class="chapter" data-level="2.7" data-path="curriculum-vitae.html"><a href="curriculum-vitae.html#key-competencies"><i class="fa fa-check"></i><b>2.7</b> Key Competencies</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="my-future-in-life-sciences.html"><a href="my-future-in-life-sciences.html"><i class="fa fa-check"></i><b>3</b> My Future in Life Sciences</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="my-future-in-life-sciences.html"><a href="my-future-in-life-sciences.html#my-desired-working-environment"><i class="fa fa-check"></i><b>3.1</b> My Desired Working Environment</a></li>
+<li class="chapter" data-level="3.2" data-path="my-future-in-life-sciences.html"><a href="my-future-in-life-sciences.html#my-current-skills"><i class="fa fa-check"></i><b>3.2</b> My Current Skills</a></li>
+<li class="chapter" data-level="3.3" data-path="my-future-in-life-sciences.html"><a href="my-future-in-life-sciences.html#areas-for-development"><i class="fa fa-check"></i><b>3.3</b> Areas for Development</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html"><i class="fa fa-check"></i><b>4</b> Free-choice Assignment: LabPrepMapper</a>
+<ul>
+<li class="chapter" data-level="4.1" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#choosing-a-new-data-science-for-biology-skill"><i class="fa fa-check"></i><b>4.1</b> Choosing a New Data Science for Biology Skill</a></li>
+<li class="chapter" data-level="4.2" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#development-of-the-project-idea"><i class="fa fa-check"></i><b>4.2</b> Development of the Project Idea</a>
+<ul>
+<li class="chapter" data-level="4.2.1" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#initial-idea"><i class="fa fa-check"></i><b>4.2.1</b> Initial idea</a></li>
+<li class="chapter" data-level="4.2.2" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#teacher-feedback-and-further-reflection"><i class="fa fa-check"></i><b>4.2.2</b> Teacher feedback and further reflection</a></li>
+</ul></li>
+<li class="chapter" data-level="4.3" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#aim-and-intended-functionality"><i class="fa fa-check"></i><b>4.3</b> Aim and Intended Functionality</a></li>
+<li class="chapter" data-level="4.4" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#scope-and-responsible-use"><i class="fa fa-check"></i><b>4.4</b> Scope and Responsible Use</a></li>
+<li class="chapter" data-level="4.5" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#learning-objectives-and-technical-approach"><i class="fa fa-check"></i><b>4.5</b> Learning Objectives and Technical Approach</a></li>
+<li class="chapter" data-level="4.6" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#current-progress-26-november-2026"><i class="fa fa-check"></i><b>4.6</b> Current Progress (26 November 2026)</a></li>
+<li class="chapter" data-level="4.7" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#planning-and-approach"><i class="fa fa-check"></i><b>4.7</b> Planning and Approach</a>
+<ul>
+<li class="chapter" data-level="4.7.1" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#distribution-of-available-time"><i class="fa fa-check"></i><b>4.7.1</b> Distribution of Available Time</a></li>
+<li class="chapter" data-level="4.7.2" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#updated-implementation-schedule"><i class="fa fa-check"></i><b>4.7.2</b> Updated Implementation Schedule</a></li>
+</ul></li>
+<li class="chapter" data-level="4.8" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#requirements"><i class="fa fa-check"></i><b>4.8</b> Requirements</a></li>
+<li class="chapter" data-level="4.9" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#development-and-final-product"><i class="fa fa-check"></i><b>4.9</b> Development and Final Product</a></li>
+<li class="chapter" data-level="4.10" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#reflection-on-the-development-process-and-use-of-ai"><i class="fa fa-check"></i><b>4.10</b> Reflection on the Development Process and Use of AI</a></li>
+<li class="chapter" data-level="4.11" data-path="free-choice-assignment-labprepmapper.html"><a href="free-choice-assignment-labprepmapper.html#references-and-tools"><i class="fa fa-check"></i><b>4.11</b> References and Tools</a></li>
+</ul></li>
+<li class="chapter" data-level="5" data-path="data-management.html"><a href="data-management.html"><i class="fa fa-check"></i><b>5</b> Data Management</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="data-management.html"><a href="data-management.html#daur2-rna-seq-assignment"><i class="fa fa-check"></i><b>5.1</b> DAUR2 RNA-seq assignment</a>
+<ul>
+<li class="chapter" data-level="5.1.1" data-path="data-management.html"><a href="data-management.html#folder-structure"><i class="fa fa-check"></i><b>5.1.1</b> Folder structure</a></li>
+<li class="chapter" data-level="5.1.2" data-path="data-management.html"><a href="data-management.html#readme"><i class="fa fa-check"></i><b>5.1.2</b> README</a></li>
+</ul></li>
+<li class="chapter" data-level="5.2" data-path="data-management.html"><a href="data-management.html#portfolio"><i class="fa fa-check"></i><b>5.2</b> Portfolio</a>
+<ul>
+<li class="chapter" data-level="5.2.1" data-path="data-management.html"><a href="data-management.html#folder-structure-1"><i class="fa fa-check"></i><b>5.2.1</b> Folder structure</a></li>
+<li class="chapter" data-level="5.2.2" data-path="data-management.html"><a href="data-management.html#readme-1"><i class="fa fa-check"></i><b>5.2.2</b> README</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="reproducible-science.html"><a href="reproducible-science.html"><i class="fa fa-check"></i><b>6</b> Reproducible Science</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="reproducible-science.html"><a href="reproducible-science.html#c.-elegans-data-analysis"><i class="fa fa-check"></i><b>6.1</b> C. elegans data analysis</a>
+<ul>
+<li class="chapter" data-level="6.1.1" data-path="reproducible-science.html"><a href="reproducible-science.html#data-preparation"><i class="fa fa-check"></i><b>6.1.1</b> Data preparation</a></li>
+<li class="chapter" data-level="6.1.2" data-path="reproducible-science.html"><a href="reproducible-science.html#raw-data-visualization"><i class="fa fa-check"></i><b>6.1.2</b> Raw data visualization</a></li>
+<li class="chapter" data-level="6.1.3" data-path="reproducible-science.html"><a href="reproducible-science.html#normalization"><i class="fa fa-check"></i><b>6.1.3</b> Normalization</a></li>
+<li class="chapter" data-level="6.1.4" data-path="reproducible-science.html"><a href="reproducible-science.html#results-and-interpretation"><i class="fa fa-check"></i><b>6.1.4</b> Results and interpretation</a></li>
+<li class="chapter" data-level="6.1.5" data-path="reproducible-science.html"><a href="reproducible-science.html#future-research"><i class="fa fa-check"></i><b>6.1.5</b> Future research</a></li>
+</ul></li>
+<li class="chapter" data-level="6.2" data-path="reproducible-science.html"><a href="reproducible-science.html#deep-dive-into-an-article"><i class="fa fa-check"></i><b>6.2</b> Deep dive into an article</a>
+<ul>
+<li class="chapter" data-level="6.2.1" data-path="reproducible-science.html"><a href="reproducible-science.html#research-question-and-summary"><i class="fa fa-check"></i><b>6.2.1</b> Research question and summary</a></li>
+<li class="chapter" data-level="6.2.2" data-path="reproducible-science.html"><a href="reproducible-science.html#reproducibility-assessment"><i class="fa fa-check"></i><b>6.2.2</b> Reproducibility assessment</a></li>
+<li class="chapter" data-level="6.2.3" data-path="reproducible-science.html"><a href="reproducible-science.html#reviewing-the-r-code"><i class="fa fa-check"></i><b>6.2.3</b> Reviewing the R code</a></li>
+<li class="chapter" data-level="6.2.4" data-path="reproducible-science.html"><a href="reproducible-science.html#reproducing-figure-3"><i class="fa fa-check"></i><b>6.2.4</b> Reproducing Figure 3</a></li>
+<li class="chapter" data-level="6.2.5" data-path="reproducible-science.html"><a href="reproducible-science.html#use-of-ai"><i class="fa fa-check"></i><b>6.2.5</b> Use of AI</a></li>
+<li class="chapter" data-level="6.2.6" data-path="reproducible-science.html"><a href="reproducible-science.html#references"><i class="fa fa-check"></i><b>6.2.6</b> References</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html"><i class="fa fa-check"></i><b>7</b> TexBox: A toolbox for text utilities in R</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#why-texbox"><i class="fa fa-check"></i><b>7.1</b> Why TexBox?</a></li>
+<li class="chapter" data-level="7.2" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#whats-inside-the-toolbox"><i class="fa fa-check"></i><b>7.2</b> What’s inside the toolbox?</a>
+<ul>
+<li class="chapter" data-level="7.2.1" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#word_count"><i class="fa fa-check"></i><b>7.2.1</b> 1. <code>word_count()</code></a></li>
+<li class="chapter" data-level="7.2.2" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#sentence_count"><i class="fa fa-check"></i><b>7.2.2</b> 2. <code>sentence_count()</code></a></li>
+<li class="chapter" data-level="7.2.3" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#clean_text"><i class="fa fa-check"></i><b>7.2.3</b> 3. <code>clean_text()</code></a></li>
+<li class="chapter" data-level="7.2.4" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#text_summary"><i class="fa fa-check"></i><b>7.2.4</b> 4. <code>text_summary()</code></a></li>
+</ul></li>
+<li class="chapter" data-level="7.3" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#developing-an-r-package"><i class="fa fa-check"></i><b>7.3</b> Developing an R package</a>
+<ul>
+<li class="chapter" data-level="7.3.1" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#package-structure"><i class="fa fa-check"></i><b>7.3.1</b> Package structure</a></li>
+</ul></li>
+<li class="chapter" data-level="7.4" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#documenting-the-functions-with-roxygen2"><i class="fa fa-check"></i><b>7.4</b> Documenting the functions with roxygen2</a></li>
+<li class="chapter" data-level="7.5" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#a-vignette-as-a-user-guide"><i class="fa fa-check"></i><b>7.5</b> A vignette as a user guide</a></li>
+<li class="chapter" data-level="7.6" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#testing-and-validation"><i class="fa fa-check"></i><b>7.6</b> Testing and validation</a></li>
+<li class="chapter" data-level="7.7" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#sharing-texbox-through-github"><i class="fa fa-check"></i><b>7.7</b> Sharing TexBox through GitHub</a></li>
+<li class="chapter" data-level="7.8" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#reflection-what-i-learned"><i class="fa fa-check"></i><b>7.8</b> Reflection: What I learned</a></li>
+<li class="chapter" data-level="7.9" data-path="texbox-a-toolbox-for-text-utilities-in-r.html"><a href="texbox-a-toolbox-for-text-utilities-in-r.html#links-and-resources"><i class="fa fa-check"></i><b>7.9</b> Links and resources</a></li>
+</ul></li>
+<li class="chapter" data-level="8" data-path="projecticum-introduction.html"><a href="projecticum-introduction.html"><i class="fa fa-check"></i><b>8</b> Projecticum Introduction</a></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Portfolio</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="projecticum-introduction" class="section level1 hasAnchor" number="8">
+<h1><span class="header-section-number">8</span> Projecticum Introduction<a href="projecticum-introduction.html#projecticum-introduction" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>Artificial intelligence (AI) is increasingly being explored as a way to support healthcare professionals and improve clinical workflows. In radiology, AI tools can assist with analysing medical images, such as X-rays and CT scans, and may support radiologists in their daily work. A systematic review of AI implementation in medical imaging found that most studies measuring task time reported reductions. However, the combined analyses did not show a statistically significant overall effect. This suggests that efficiency gains are possible, but may depend on the specific AI application and how it is integrated into the workflow <span class="citation">(<a href="#ref-wenderottEffectsArtificialIntelligence2024">Wenderott et al. 2024</a>)</span>.</p>
+<p>Besides the potential benefits, introducing AI also has financial and organisational implications for hospitals. Costs may be associated with developing or acquiring an AI system, implementing it in existing workflows, hosting it and maintaining it. At the same time, AI could potentially reduce the time required for certain tasks, increase staff capacity and affect the costs per patient. For example, <span class="citation">Bharadwaj et al. (<a href="#ref-bharadwajUnlockingValueQuantifying2024">2024</a>)</span> developed a return-on-investment calculator to estimate the financial and non-financial value of an AI-powered radiology platform. However, a recent systematic review found that the available evidence on the cost-effectiveness of AI in radiology remains limited. The included studies relied on theoretical models rather than prospective evaluations in real-world clinical settings <span class="citation">(<a href="#ref-brinCosteffectivenessArtificialIntelligence2026">Brin and Tau 2026</a>)</span>. This makes it important to carefully consider the assumptions and input parameters used when estimating the potential costs and benefits of AI.</p>
+<p>One approach used to evaluate healthcare technologies is <strong>Health Technology Assessment (HTA)</strong>. HTA is a systematic and multidisciplinary process that assesses the properties, effects and consequences of health technologies and interventions. It considers not only economic aspects, but also organisational, social and ethical consequences <span class="citation">(<a href="#ref-HealthTechnologyAssessment">World Health Organization, n.d.</a>)</span>. HTA is therefore not limited to AI, but can be used to evaluate many different types of healthcare technologies. Clear and transparent reporting of economic evaluations is also important. The CHEERS 2022 guidelines provide recommendations for reporting health economic evaluations, helping readers understand the methods, assumptions and results of an evaluation <span class="citation">(<a href="#ref-husereauConsolidatedHealthEconomic2022">Husereau et al. 2022</a>)</span>.</p>
+<p>During the Data Sciences for Biology 2 course at Utrecht University of Applied Sciences, I am working with fellow students on a Projecticum based on an existing Excel-based HTA model. This model was developed to estimate the costs and potential benefits of implementing AI in a hospital radiology department. The aim of our project is to translate the existing Excel model into R and make it accessible through an R Shiny dashboard. The dashboard should allow users to adjust relevant input parameters, such as the profession being considered and the number of years allocated to AI development, and view the resulting outputs. The original Excel file will be used as a reference to check whether the R implementation produces the same results when given identical inputs. Ultimately, this should provide a more accessible and adaptable way to explore the potential costs and benefits of AI implementation in different professional settings.</p>
+
+<div id="refs" class="references csl-bib-body hanging-indent">
+<div class="csl-entry">
+Bharadwaj, Prateek, Lauren Nicola, Manon Breau-Brunel, et al. 2024. <span>“Unlocking the <span>Value</span>: <span>Quantifying</span> the <span>Return</span> on <span>Investment</span> of <span>Hospital Artificial Intelligence</span>.”</span> <em>Journal of the American College of Radiology</em>, Focus on <span>Innovation</span>, vol. 21 (10): 1677–85. <a href="https://doi.org/10.1016/j.jacr.2024.02.034">https://doi.org/10.1016/j.jacr.2024.02.034</a>.
+</div>
+<div class="csl-entry">
+Brin, Dana, and Noam Tau. 2026. <span>“Cost-Effectiveness of Artificial Intelligence Tools in Radiology: A Systematic Review.”</span> <em>European Radiology</em> 36 (5): 3755–65. <a href="https://doi.org/10.1007/s00330-025-12242-4">https://doi.org/10.1007/s00330-025-12242-4</a>.
+</div>
+<div class="csl-entry">
+Husereau, Don, Michael Drummond, Federico Augustovski, et al. 2022. <span>“Consolidated <span>Health Economic Evaluation Reporting Standards</span> 2022 (<span>CHEERS</span> 2022) Statement: Updated Reporting Guidance for Health Economic Evaluations.”</span> <em>BMJ</em> 376 (January): e067975. <a href="https://doi.org/10.1136/bmj-2021-067975">https://doi.org/10.1136/bmj-2021-067975</a>.
+</div>
+<div class="csl-entry">
+Wenderott, Katharina, Jim Krups, Fiona Zaruchas, and Matthias Weigl. 2024. <span>“Effects of Artificial Intelligence Implementation on Efficiency in Medical Imaging—a Systematic Literature Review and Meta-Analysis.”</span> <em>Npj Digital Medicine</em> 7 (1): 265. <a href="https://doi.org/10.1038/s41746-024-01248-9">https://doi.org/10.1038/s41746-024-01248-9</a>.
+</div>
+<div class="csl-entry">
+World Health Organization. n.d. <span>“Health Technology Assessment - <span>Global</span>.”</span> In <em>World Health Organization</em>. Https://www.who.int/teams/health-systems-governance-and-financing/economic-analysis/health-technology-assessment.
+</div>
+</div>
+</div>
+<h3>References</h3>
+<div id="refs" class="references csl-bib-body hanging-indent">
+<div id="ref-bharadwajUnlockingValueQuantifying2024" class="csl-entry">
+Bharadwaj, Prateek, Lauren Nicola, Manon Breau-Brunel, et al. 2024. <span>“Unlocking the <span>Value</span>: <span>Quantifying</span> the <span>Return</span> on <span>Investment</span> of <span>Hospital Artificial Intelligence</span>.”</span> <em>Journal of the American College of Radiology</em>, Focus on <span>Innovation</span>, vol. 21 (10): 1677–85. <a href="https://doi.org/10.1016/j.jacr.2024.02.034">https://doi.org/10.1016/j.jacr.2024.02.034</a>.
+</div>
+<div id="ref-brinCosteffectivenessArtificialIntelligence2026" class="csl-entry">
+Brin, Dana, and Noam Tau. 2026. <span>“Cost-Effectiveness of Artificial Intelligence Tools in Radiology: A Systematic Review.”</span> <em>European Radiology</em> 36 (5): 3755–65. <a href="https://doi.org/10.1007/s00330-025-12242-4">https://doi.org/10.1007/s00330-025-12242-4</a>.
+</div>
+<div id="ref-husereauConsolidatedHealthEconomic2022" class="csl-entry">
+Husereau, Don, Michael Drummond, Federico Augustovski, et al. 2022. <span>“Consolidated <span>Health Economic Evaluation Reporting Standards</span> 2022 (<span>CHEERS</span> 2022) Statement: Updated Reporting Guidance for Health Economic Evaluations.”</span> <em>BMJ</em> 376 (January): e067975. <a href="https://doi.org/10.1136/bmj-2021-067975">https://doi.org/10.1136/bmj-2021-067975</a>.
+</div>
+<div id="ref-wenderottEffectsArtificialIntelligence2024" class="csl-entry">
+Wenderott, Katharina, Jim Krups, Fiona Zaruchas, and Matthias Weigl. 2024. <span>“Effects of Artificial Intelligence Implementation on Efficiency in Medical Imaging—a Systematic Literature Review and Meta-Analysis.”</span> <em>Npj Digital Medicine</em> 7 (1): 265. <a href="https://doi.org/10.1038/s41746-024-01248-9">https://doi.org/10.1038/s41746-024-01248-9</a>.
+</div>
+<div id="ref-HealthTechnologyAssessment" class="csl-entry">
+World Health Organization. n.d. <span>“Health Technology Assessment - <span>Global</span>.”</span> In <em>World Health Organization</em>. Https://www.who.int/teams/health-systems-governance-and-financing/economic-analysis/health-technology-assessment.
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="texbox-a-toolbox-for-text-utilities-in-r.html" class="navigation navigation-prev navigation-unique" aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": null,
+    "text": null
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+</body>
+
+</html>
