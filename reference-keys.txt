@@ -7,6 +7,7 @@ laboratory-skills
 projects
 work-experience
 key-competencies
+languages
 my-future-in-life-sciences
 my-desired-working-environment
 my-current-skills
